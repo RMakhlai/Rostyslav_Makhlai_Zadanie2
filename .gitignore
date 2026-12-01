@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.spec
+
+# Virtuálne prostredia
+.venv/
+.venv*/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.manifest
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
