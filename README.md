@@ -37,7 +37,8 @@ Desktopová aplikácia v jazyku Python (`Tkinter` + `Matplotlib` + `NumPy`) s tm
 
 ### 1) Spustiteľná verzia `.exe` (bez Pythonu)
 
-1. Otvorte stránku **Releases** repozitára: `https://github.com/Makhlai-R/Rostyslav_Makhlai_Zadanie2/releases/latest`
+1. Otvorte stránku **Releases** repozitára:
+   https://github.com/RMakhlai/Rostyslav_Makhlai_Zadanie2/releases/latest
 2. Stiahnite súbor **`Rostyslav_Makhlai_Zadanie2.exe`**.
 3. Dvakrát naň kliknite (`.exe` je samostatný súbor, Python nie je potrebný).
 
@@ -48,7 +49,7 @@ Desktopová aplikácia v jazyku Python (`Tkinter` + `Matplotlib` + `NumPy`) s tm
 ### 2) Zdrojový kód (potrebný Python 3.10+)
 
 ```powershell
-git clone https://github.com/Makhlai-R/Rostyslav_Makhlai_Zadanie2.git
+git clone https://github.com/RMakhlai/Rostyslav_Makhlai_Zadanie2.git
 cd Rostyslav_Makhlai_Zadanie2
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
